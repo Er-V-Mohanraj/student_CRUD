@@ -1,0 +1,28 @@
+[
+    {"id":1
+    ,"name":"abc",
+    "age":18,
+    "department":"cse"
+     },
+     {"id":2
+    ,"name":"aaa",
+    "age":19,
+    "department":"ecs"
+     },
+     {"id":3
+    ,"name":"bbb",
+    "age":20,
+    "department":"eee"
+     },
+     {"id":4
+    ,"name":"ddd",
+    "age":30,
+    "department":"cse"
+     },
+     {"id":5
+    ,"name":"fff",
+    "age":20,
+    "department":"ece"
+     }
+
+]
